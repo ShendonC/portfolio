@@ -1,0 +1,9 @@
+# Configuração de deploy — Cloudflare Workers (static assets).
+# Só duas coisas importam aqui:
+#   name  → vira parte da URL: <name>.<sua-conta>.workers.dev
+#   directory → a pasta que vai pro ar. Não mude.
+name = "portfolio"
+compatibility_date = "2026-09-14"
+
+[assets]
+directory = "./public/"

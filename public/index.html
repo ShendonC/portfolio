@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luiz Otavio Brito Freixo — Produtor e editor audiovisual · IA generativa e automação</title>
+<meta name="description" content="Portfólio de Luiz Otavio Brito Freixo: produção e edição audiovisual, broadcast, IA generativa e automação de mídia. São Paulo, Brasil.">
+<meta name="theme-color" content="#0a0c0f">
+<link rel="canonical" href="https://portfolio.luizfreixo.workers.dev/">
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
+<link rel="preload" href="fontes/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/MartianMono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="midia/capa-reel.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2315181d'/><rect x='6' y='9' width='20' height='14' fill='none' stroke='%23f5a63c' stroke-width='2'/></svg>">
+<meta property="og:title" content="Luiz Otavio Brito Freixo — Produtor e editor audiovisual · IA generativa e automação">
+<meta property="og:description" content="Broadcast, publicidade, IA generativa e automação audiovisual. São Paulo, Brasil.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfolio.luizfreixo.workers.dev/">
+<meta property="og:image" content="https://portfolio.luizfreixo.workers.dev/midia/capa-reel.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Luiz Otavio Brito Freixo — Produtor e editor audiovisual · IA generativa e automação">
+<meta name="twitter:description" content="Broadcast, publicidade, IA generativa e automação audiovisual. São Paulo, Brasil.">
+<meta name="twitter:image" content="https://portfolio.luizfreixo.workers.dev/midia/capa-reel.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Luiz Otavio Brito Freixo","jobTitle":"Produtor e Editor Audiovisual | Especialista em IA Generativa e Automação","url":"https://portfolio.luizfreixo.workers.dev/","image":"https://portfolio.luizfreixo.workers.dev/midia/retrato.jpg","address":{"@type":"PostalAddress","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"FIAP"},{"@type":"CollegeOrUniversity","name":"Universidade Santa Cecília"}],"sameAs":["https://www.linkedin.com/in/luiz-otavio-brito-freixo"]}
+</script>
+</head>
+<body>
+
+<a class="pular-conteudo" href="#trabalhos" data-t="pularConteudo"></a>
+
+<!-- névoa: o fundo da sala. Vazio de propósito — quem pinta é o CSS. -->
+<div class="nevoa" aria-hidden="true"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+
+<header class="fixa" id="fixa">
+  <a class="quem" href="#topo">
+    <span id="nome-fixa"></span>
+  </a>
+  <nav id="nav" aria-label="Seções"></nav>
+  <div class="idioma" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<!-- instrumento flutuante: acompanha a leitura e mostra a cor da seção -->
+<aside class="scope-flutuante" id="scope-flutuante" aria-hidden="true">
+  <div class="scope-quadro">
+    <span class="rotulo">Vectorscope · SMPTE 75%</span>
+    <div class="scope-linha">
+      <svg class="scope" viewBox="0 0 240 240" role="img" aria-label="Vectorscope">
+        <circle cx="120" cy="120" r="108" fill="#0a0d11" stroke="#272e37"/>
+        <circle cx="120" cy="120" r="72" fill="none" stroke="#1b212a"/>
+        <circle cx="120" cy="120" r="36" fill="none" stroke="#1b212a"/>
+        <line x1="12" y1="120" x2="228" y2="120" stroke="#1b212a"/>
+        <line x1="120" y1="12" x2="120" y2="228" stroke="#1b212a"/>
+        <g id="alvos"></g>
+        <g id="traco"></g>
+      </svg>
+      <div class="ref" id="ref"></div>
+    </div>
+    <div class="scope-secao"><span class="tira" id="tira-fixa"></span><span id="secao-atual"></span></div>
+  </div>
+</aside>
+
+<div class="moldura">
+<main class="envelope" id="topo">
+
+  <!-- ═══ primeira dobra: o monitor de referência ═══ -->
+  <section class="dobra" data-paleta="topo" aria-label="Showreel">
+    <div class="palco">
+      <div class="monitor" id="monitor"></div>
+      <div class="trilho">
+        <div class="regua" id="regua" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <aside class="coluna">
+      <div class="cartao-nome">
+        <h1 id="nome"></h1>
+        <p class="papel" id="papel"></p>
+      </div>
+      <dl class="fatos" id="fatos"></dl>
+      <div class="canais" id="canais-topo"></div>
+    </aside>
+  </section>
+
+  <!-- ═══ trabalhos ═══ -->
+  <section class="secao sobe" id="trabalhos" data-paleta="trabalhos">
+    <div class="cabeca">
+      <h2 class="display" data-t="trabalhos"></h2>
+      <span class="cont num" id="cont-projetos"></span>
+    </div>
+    <div class="projetos" id="projetos"></div>
+  </section>
+
+  <!-- ═══ automação (showreel motion ponta a ponta 100% automatizado) ═══ -->
+  <section class="secao sobe" id="automacao" data-paleta="automacao">
+    <div class="cabeca">
+      <h2 class="display" data-t="automacao"></h2>
+      <span class="cont num" data-t="seloAutomacao"></span>
+    </div>
+    <div id="destaque-automacao"></div>
+  </section>
+
+  <!-- ═══ sobre (inclui trajetória e formação) ═══ -->
+  <section class="secao sobe" id="sobre" data-paleta="sobre">
+    <div class="cabeca"><h2 class="display" data-t="sobre"></h2></div>
+    <div class="sobre">
+      <figure class="retrato" id="retrato"></figure>
+      <div class="prosa" id="prosa"></div>
+    </div>
+    <div class="duplo" style="margin-top:clamp(40px,5.5vw,84px)">
+      <div>
+        <span class="rotulo sub-cabeca" data-t="experiencia"></span>
+        <ul class="lista" id="lista-trajetoria"></ul>
+      </div>
+      <div>
+        <span class="rotulo sub-cabeca" data-t="formacao"></span>
+        <ul class="lista" id="lista-formacao"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ qualificações (ferramentas, certificações, idiomas) ═══ -->
+  <section class="secao sobe" id="qualificacoes" data-paleta="qualificacoes">
+    <div class="cabeca"><h2 class="display" data-t="qualificacoes"></h2></div>
+    <span class="rotulo sub-cabeca" data-t="ferramentas"></span>
+    <div class="grades" id="grades-ferramentas"></div>
+    <div class="bloco-qualif">
+      <span class="rotulo sub-cabeca" data-t="certificacoes"></span>
+      <ul class="grade-certs" id="lista-certificacoes"></ul>
+    </div>
+    <div class="bloco-qualif">
+      <span class="rotulo sub-cabeca" data-t="idiomas"></span>
+      <ul class="grade-idiomas" id="lista-idiomas"></ul>
+    </div>
+  </section>
+
+  <!-- ═══ contato ═══ -->
+  <section class="fecho sobe" id="contato" data-paleta="contato">
+    <div class="fecho-miolo">
+      <!-- a fita inteira: barra, chamada, canais e slate de cauda num objeto só -->
+      <div class="fita">
+        <div class="fita-barras" aria-hidden="true">
+          <span style="background:var(--smpte-y)"></span>
+          <span style="background:var(--smpte-c)"></span>
+          <span style="background:var(--smpte-g)"></span>
+          <span style="background:var(--smpte-m)"></span>
+          <span style="background:var(--smpte-r)"></span>
+          <span style="background:var(--smpte-b)"></span>
+        </div>
+
+        <div class="fita-corpo">
+          <p class="display chamada" data-t="chamada"></p>
+        </div>
+        <div class="canais" id="canais-fim"></div>
+
+        <dl class="cauda-dados" id="cauda-dados"></dl>
+        <div class="cauda-fim">
+          <span data-t="fimDaFita"></span>
+          <span class="tc">TC 00:00:00:00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <span class="assin-rodape" id="rodape-nome"></span>
+    <a class="topo-link" href="#topo" data-t="voltarTopo"></a>
+    <div class="barras" aria-hidden="true" title="SMPTE 75%">
+      <span style="background:var(--smpte-y)"></span>
+      <span style="background:var(--smpte-c)"></span>
+      <span style="background:var(--smpte-g)"></span>
+      <span style="background:var(--smpte-m)"></span>
+      <span style="background:var(--smpte-r)"></span>
+      <span style="background:var(--smpte-b)"></span>
+    </div>
+  </footer>
+
+</main>
+</div>
+
+<script src="dados.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
