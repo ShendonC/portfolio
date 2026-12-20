@@ -26,7 +26,7 @@ window.DADOS = {
     // sala escura: o trabalho é para ser assistido, então o chão afunda
     trabalhos:     { cor: '#B410B4',  base: '#0B0D11',
                      nome: { pt: 'Trabalhos',     en: 'Work' } },
-    automacao:     { cor: '#B4B410',  base: '#0B0D11',
+    automacao:     { cor: '#B4B410',  base: '#06070D',
                      nome: { pt: 'Automação',     en: 'Automation' } },
     sobre:         { cor: '#10B410',  nome: { pt: 'Sobre',         en: 'About' } },
     qualificacoes: { cor: '#10B4B4',  nome: { pt: 'Qualificações', en: 'Qualifications' } },
@@ -54,13 +54,13 @@ window.DADOS = {
     sobre: {
       pt: [
         'Sete anos produzindo e editando — broadcast, treinamento offshore para plataforma de petróleo, institucional e conteúdo social. Comecei em multimídia em Santos, passei por transmissão ao vivo, e nos últimos anos a maior parte do meu trabalho virou pipeline: montar o caminho inteiro de uma peça, do roteiro à entrega, em vez de só cortar o material que chega pronto.',
-        'Atualmente atuo na micro1 (EUA, remoto) no pós-treinamento e alinhamento de modelos generativos de vídeo de fronteira — calibrando saídas multimodais e diagnosticando continuidade temporal, física de movimento, iluminação, color grading e sincronia audiovisual. Na Band construí um fluxo de produção 100% em IA generativa para novela digital — roteiro com LLM, avatares e ambientes gerados, voz sintetizada em alta fidelidade — e adaptei "Quem Ama Não Esquece" para Instagram, TikTok, YouTube e BandPlay. Antes disso, na Darkroom (EUA), produzi conteúdo audiovisual em IA de alta fidelidade com engenharia de prompt e consistência de personagem. Não trato IA como novidade de portfólio: é ferramenta de produção, e entra onde resolve prazo ou escala.',
-        'Com base técnica em Mecatrônica e 7+ anos em produção audiovisual, formalizo Ciência da Computação na FIAP enquanto desenvolvo pipelines de automação em Python, FFmpeg, ComfyUI, motion graphics programático e agentes de IA (código aberto em github.com/ShendonC). Além de acelerar a pós-produção comercial, estruturei canais digitais com operação 100% automatizada — da pré-produção e roteiro à edição, finalização e publicação — que ultrapassaram meio milhão de visualizações orgânicas no primeiro mês. Se uma etapa se repete trezentas vezes, ela vira código.'
+        'Atualmente atuo na micro1 (EUA, remoto) no pós-treinamento e alinhamento de modelos generativos de vídeo de fronteira — calibrando saídas multimodais e diagnosticando continuidade temporal, física de movimento, iluminação, color grading e sincronia audiovisual. Na Band construí um fluxo de produção 100% em IA generativa para novela digital — roteiro com LLM, avatares e ambientes gerados, voz sintetizada em alta fidelidade — e adaptei "Quem Ama Não Esquece" para Instagram, TikTok, YouTube e BandPlay. Na Band FM 96.1 também atuo como editor oficial e responsável pela pós-produção ponta a ponta do programa "Café com a Brisa", conduzindo identidade visual, pacote gráfico/motion, edição multicâmera, color grading, mixagem e desdobramentos em Reels a partir do material bruto de estúdio. Antes disso, na Darkroom (EUA), produzi conteúdo audiovisual em IA de alta fidelidade com engenharia de prompt e consistência de personagem. Não trato IA como novidade de portfólio: é ferramenta de produção, e entra onde resolve prazo ou escala.',
+        'Com base técnica em Mecatrônica e 7+ anos em produção audiovisual, formalizo Ciência da Computação na FIAP enquanto desenvolvo pipelines de automação em Python, FFmpeg, ComfyUI, motion graphics programático, agentes de IA e produtos próprios como o RunaCast — plataforma P2P WebRTC de compartilhamento de tela em 1440p/60fps com plugin nativo para Discord, auxiliares nativos em Rust de áudio (WASAPI/PipeWire) e vídeo zero-copy (NVENC/HEVC e VA-API) e sinalização serverless em Cloudflare Workers (código aberto em github.com/ShendonC). Além de acelerar a pós-produção comercial, estruturei canais digitais com operação 100% automatizada — da pré-produção e roteiro à edição, finalização e publicação — que ultrapassaram meio milhão de visualizações orgânicas no primeiro mês. Se uma etapa se repete trezentas vezes, ela vira código.'
       ],
       en: [
         'Seven years producing and editing — broadcast, offshore oil-platform safety training, corporate and social content. I started in multimedia in Santos, spent time on live streaming, and over the last few years most of my work has become pipeline work: building the whole path of a piece, from script to delivery, rather than only cutting footage that arrives finished.',
-        'Currently at micro1 (US, remote), I contribute to the post-training and alignment lifecycle of frontier generative video AI models — executing comparative preference evaluations and diagnosing temporal continuity, motion physics, lighting, color grading, and audio-visual sync. At Band I built a fully generative-AI production workflow for digital soap operas — LLM-written scripts, generated avatars and environments, high-fidelity synthesized voice — and adapted the show "Quem Ama Não Esquece" for Instagram, TikTok, YouTube and BandPlay. Previously, at Darkroom (US), I produced high-fidelity AI-generated audiovisual content applying prompt engineering and character consistency pipelines. I don\'t treat AI as a portfolio novelty: it is a production tool, and it goes where it solves a deadline or a scale problem.',
-        'Backed by a technical foundation in Mechatronics and 7+ years in audiovisual production, I am formalizing a B.Sc. in Computer Science at FIAP while shipping production Python, FFmpeg, ComfyUI, programmatic motion, and agentic AI pipelines (open-source tooling at github.com/ShendonC). Beyond accelerating commercial post-production, I architected fully automated digital channels — running end to end from pre-production and scripting to editing, finishing, and publishing — that passed half a million organic views in their first month. If a stage repeats three hundred times, it becomes code.'
+        'Currently at micro1 (US, remote), I contribute to the post-training and alignment lifecycle of frontier generative video AI models — executing comparative preference evaluations and diagnosing temporal continuity, motion physics, lighting, color grading, and audio-visual sync. At Band I built a fully generative-AI production workflow for digital soap operas — LLM-written scripts, generated avatars and environments, high-fidelity synthesized voice — and adapted the show "Quem Ama Não Esquece" for Instagram, TikTok, YouTube and BandPlay. On Band FM 96.1 I also serve as Official Editor & End-to-End Post-Production Lead for "Café com a Brisa", owning brand identity, custom broadcast motion package, multi-cam editing, color grading, audio mastering, and 9:16 Reels deliverables from raw studio footage. Previously, at Darkroom (US), I produced high-fidelity AI-generated audiovisual content applying prompt engineering and character consistency pipelines. I don\'t treat AI as a portfolio novelty: it is a production tool, and it goes where it solves a deadline or a scale problem.',
+        'Backed by a technical foundation in Mechatronics and 7+ years in audiovisual production, I am formalizing a B.Sc. in Computer Science at FIAP while shipping production Python, FFmpeg, ComfyUI, programmatic motion, agentic AI pipelines, and original products like RunaCast — a 1440p/60fps P2P WebRTC screen-sharing and watch-party platform with a native Discord plugin, native Rust helpers for audio (WASAPI/PipeWire) and zero-copy video (NVENC/HEVC & VA-API), and serverless Cloudflare Workers signaling (open-source tooling at github.com/ShendonC). Beyond accelerating commercial post-production, I architected fully automated digital channels — running end to end from pre-production and scripting to editing, finishing, and publishing — that passed half a million organic views in their first month. If a stage repeats three hundred times, it becomes code.'
       ]
     }
   },
@@ -84,9 +84,9 @@ window.DADOS = {
      Área dedicada destacando a geração programática de motion graphics e
      finalização audiovisual ponta a ponta via código.                     */
   automacao: {
-    youtube: 'RDPoBO1ogxQ',
+    youtube: 'PkWnTRz1NCU',
     poster: 'midia/capa-automacao.jpg',
-    duracao: '00:28',
+    duracao: '01:26',
     ano: '2026',
     titulo: {
       pt: 'Showreel — Motion Ponta a Ponta 100% Automatizado',
@@ -101,8 +101,8 @@ window.DADOS = {
       en: 'Programmatic motion · 60fps'
     },
     feito: {
-      pt: 'Showreel gerado 100% por código ponta a ponta: estruturação de roteiro e decupagem em beats (120 BPM), síntese visual determinística em 60fps (HTML5, Canvas 2D/3D e GSAP), captura automatizada via Chromium headless, mixagem de áudio procedural normalizada em -14 LUFS e masterização final via Python e FFmpeg.',
-      en: 'Showreel generated 100% by code end to end: beat-locked script breakdown (120 BPM), deterministic 60fps visual synthesis (HTML5, 2D/3D Canvas, and GSAP), automated frame capture via headless Chromium, procedural audio mixing normalized to -14 LUFS, and final mastering via Python and FFmpeg.'
+      pt: 'Showreel gerado e finalizado ponta a ponta via pipeline híbrida de IA generativa e motion programático em 60fps: decupagem travada ao beat (128 BPM), síntese visual com Gemini Omni 1.2 Flash e Nano Banana 3, trilha autoral no Lyria 4, gráficos HTML5/Canvas/GSAP em Chromium headless, mixagem EBU R128 (-14 LUFS), masterização BT.709 em Python/FFmpeg e auditoria visual automatizada em circuito fechado (VLM QA).',
+      en: 'End-to-end AI and programmatic motion showreel at 60fps: beat-locked breakdown (128 BPM), generative visual synthesis with Gemini Omni 1.2 Flash and Nano Banana 3, original score via Lyria 4, headless Chromium HTML5/Canvas/GSAP graphics, EBU R128 (-14 LUFS) mixing, BT.709 mastering in Python/FFmpeg, and automated closed-loop visual QA (VLM).'
     },
     problema: {
       pt: 'Produzir motion graphics complexos em 60fps com precisão matemática de curvas, sincronia musical ao beat e verificação visual automatizada de contraste e geometria — eliminando keyframes manuais em timeline tradicional.',
@@ -110,20 +110,52 @@ window.DADOS = {
     },
     etapas: [
       {
-        rotulo: { pt: '01 · Decupagem e direção', en: '01 · Breakdown & direction' },
-        valor:  { pt: 'Roteiro estruturado em beats (120 BPM) com janelas de leitura e transições calculadas antes do render.', en: 'Beat-locked script (120 BPM) with calculated reading windows and transitions prior to rendering.' }
+        rotulo: { pt: '01 · Direção e IA generativa', en: '01 · Direction & generative AI' },
+        valor:  { pt: 'Decupagem ao beat (128 BPM), cenas em Gemini Omni 1.2 Flash, assets em Nano Banana 3 e trilha no Lyria 4.', en: 'Beat-locked breakdown (128 BPM), Gemini Omni 1.2 Flash scenes, Nano Banana 3 assets, and Lyria 4 score.' }
       },
       {
-        rotulo: { pt: '02 · Render programático 60fps', en: '02 · 60fps programmatic render' },
-        valor:  { pt: 'Composição vetorial e física em HTML5, Canvas e GSAP capturada quadro a quadro em Full HD.', en: 'Vector and physics composition in HTML5, Canvas, and GSAP captured frame by frame in Full HD.' }
+        rotulo: { pt: '02 · Motion programático 60fps', en: '02 · 60fps programmatic motion' },
+        valor:  { pt: 'Composição vetorial e física em HTML5/Canvas/GSAP capturada quadro a quadro em Full HD (BT.709).', en: 'Vector and physics composition in HTML5/Canvas/GSAP captured frame by frame in Full HD (BT.709).' }
       },
       {
-        rotulo: { pt: '03 · Áudio -14 LUFS e QA', en: '03 · -14 LUFS audio & QA' },
-        valor:  { pt: 'Síntese sonora procedural, masterização FFmpeg e verificação automática de contraste e cortes.', en: 'Procedural sound synthesis, FFmpeg mastering, and automated verification of contrast and cuts.' }
+        rotulo: { pt: '03 · Masterização e QA automático', en: '03 · Mastering & automated QA' },
+        valor:  { pt: 'Montagem em Python/FFmpeg, loudness EBU R128 (-14 LUFS) e verificação visual automatizada (VLM QA).', en: 'Python/FFmpeg assembly, EBU R128 (-14 LUFS) loudness, and automated visual verification (VLM QA).' }
       }
     ],
     github: 'https://github.com/ShendonC',
-    ferramentas: ['Python', 'FFmpeg', 'HTML5 / Canvas', 'GSAP 60fps', 'Playwright / CDP', 'EBU R128 (-14 LUFS)', 'GitHub · github.com/ShendonC']
+    ferramentas: ['Gemini Omni 1.2 Flash', 'Nano Banana 3', 'Lyria 4', 'HTML5 / Canvas / GSAP 60fps', 'Python / FFmpeg', 'BT.709 · EBU R128 (-14 LUFS)', 'Automated Visual QA (VLM)', 'GitHub · github.com/ShendonC'],
+    destaques: [
+      {
+        tag: { pt: 'Produto próprio · WebRTC + Rust', en: 'Original product · WebRTC + Rust' },
+        titulo: { pt: 'RunaCast — Streaming 1440p/60fps & Plugin Discord', en: 'RunaCast — 1440p/60fps Streaming & Discord Plugin' },
+        descricao: {
+          pt: 'Plataforma P2P WebRTC de compartilhamento de tela e Watch Party (v1.6.7) com plugin nativo para Discord/Vencord (TypeScript/React/Electron IPC), auxiliares nativos em Rust de vídeo zero-copy (DXGI/MFT NVENC/HEVC e VA-API Linux) e áudio WASAPI/PipeWire, sinalização serverless em Cloudflare Workers + Durable Objects e instaladores multiplataforma.',
+          en: 'P2P WebRTC screen-sharing and Watch Party platform (v1.6.7) with a native Discord/Vencord plugin (TypeScript/React/Electron IPC), native Rust helpers for zero-copy video (DXGI/MFT NVENC/HEVC & Linux VA-API) and WASAPI/PipeWire audio, serverless Cloudflare Workers + Durable Objects signaling, and cross-platform installers.'
+        },
+        url: 'https://runacast.pages.dev',
+        rotuloUrl: { pt: 'Acessar runacast.pages.dev', en: 'Open runacast.pages.dev' }
+      },
+      {
+        tag: { pt: 'Open source · Rust & Sistemas', en: 'Open source · Rust & Systems' },
+        titulo: { pt: 'Runa Suite — Native Rust Core & Desktop', en: 'Runa Suite — Native Rust Core & Desktop' },
+        descricao: {
+          pt: 'Ecossistema nativo em Rust e C++23 focado em baixo consumo: runa-core (daemon IPC, vault, policy e gateway MCP progressivo em 4,4 MB), runa-panel (driver WinUSB e estúdio 30fps para LCD 8,8"), runa-rgb (controlador RGB em DirectX 12 seguro para OLED VRR), runa-toys (captura com marcação e utilitários em <1 MB RAM) e windhawk-mods para Windows 11.',
+          en: 'Low-overhead native Rust and C++23 systems suite: runa-core (4.4 MB IPC daemon, vault, policy engine & progressive MCP gateway), runa-panel (WinUSB driver & 30fps HUD studio for 8.8" LCDs), runa-rgb (DirectX 12 VRR-safe RGB controller), runa-toys (sub-1 MB Snip & desktop utilities), and custom Windows 11 Windhawk mods.'
+        },
+        url: 'https://github.com/ShendonC/runa-core',
+        rotuloUrl: { pt: 'Explorar runa-core no GitHub', en: 'Explore runa-core on GitHub' }
+      },
+      {
+        tag: { pt: 'Open source · Vídeo & AI QA', en: 'Open source · Video & AI QA' },
+        titulo: { pt: 'Broadcast, Motion 60fps & AI QA Tooling', en: 'Broadcast, 60fps Motion & AI QA Tooling' },
+        descricao: {
+          pt: 'Suite pública de engenharia audiovisual e avaliação de modelos: ffmpeg-broadcast-mastering (EBU R128 -14 LUFS / BT.709), gsap-60fps-video-renderer (renderização determinística a 60fps), vlm-video-qa-critic (auditoria visual em circuito fechado), video-ai-eval-rubrics (JSON Schema 2020-12) e broadcast-ai-pipeline-architecture.',
+          en: 'Public audiovisual engineering and AI evaluation suite: ffmpeg-broadcast-mastering (EBU R128 -14 LUFS / BT.709), gsap-60fps-video-renderer (deterministic 60fps virtual-time motion), vlm-video-qa-critic (closed-loop visual QA), video-ai-eval-rubrics (Draft 2020-12 schemas), and broadcast-ai-pipeline-architecture.'
+        },
+        url: 'https://github.com/ShendonC',
+        rotuloUrl: { pt: 'Ver repositórios no GitHub', en: 'Browse GitHub repositories' }
+      }
+    ]
   },
 
   /* ══ PROJETOS ════════════════════════════════════════════════════════
@@ -155,6 +187,25 @@ window.DADOS = {
         en: 'A show built for radio storytelling and TV pacing had to become a visual piece that holds attention in the first three seconds while preserving character consistency and dramatic tone.'
       },
       ferramentas: ['Premiere', 'After Effects', 'Photoshop', 'Google Flow', 'Veo', 'ElevenLabs']
+    },
+    {
+      id: 'cafe-com-a-brisa',
+      largura: 'cheia',
+      youtube: 'TtzckMoe2qc',
+      duracao: '25:47',
+      titulo:  { pt: 'Café com a Brisa #03 — Gabriel Fanart (Band FM 96.1)', en: 'Café com a Brisa #03 — Gabriel Fanart (Band FM 96.1)' },
+      cliente: 'Band FM 96.1 — Grupo Bandeirantes',
+      ano: '2026',
+      tipo: { pt: 'Broadcast + Motion', en: 'Broadcast + Motion' },
+      feito: {
+        pt: 'Editor oficial e responsável pela pós-produção ponta a ponta do programa, assinando identidade visual, pacote gráfico/motion, edição multicâmera (3 câmeras), color grading adaptativo, masterização em -14 LUFS e desdobramentos em Reels a partir do material bruto de estúdio. Inclui logotipo, vinheta de abertura em Full HD (8,4s), GCs animados em ProRes 4444 com transparência, transições, HUDs gráficos, thumbnails autorais e dezenas de cortes verticais em Reels ao longo dos episódios semanais.',
+        en: 'Official Editor & End-to-End Post-Production Lead for the show, owning brand identity, custom broadcast motion package, 3-camera studio editing, adaptive color grading, -14 LUFS audio mastering, and 9:16 Reels deliverables from raw studio footage. Includes custom logo, Full HD broadcast opening animation (8.4s), animated vector lower thirds (ProRes 4444 alpha), transitions, graphic HUDs, custom thumbnails, and dozens of vertical Reels deliverables across weekly episodes.'
+      },
+      problema: {
+        pt: 'Transformar horas de gravação bruta multicâmera em um programa semanal de 25 a 28 minutos com acabamento de broadcast e dezenas de cortes verticais — estruturando uma pipeline enxuta de pós-produção com apoio de automação customizada em Python, FFmpeg, Whisper e ExtendScript.',
+        en: 'Turning hours of raw multi-camera studio footage into a weekly 25–28 minute broadcast-grade show plus dozens of vertical Reels — running a streamlined end-to-end post-production pipeline supported by custom Python, FFmpeg, Whisper, and ExtendScript automation.'
+      },
+      ferramentas: ['Premiere', 'After Effects', 'Photoshop', 'Python / FFmpeg', 'Whisper', 'ExtendScript', 'EBU R128 (-14 LUFS)']
     },
     {
       id: 'lopes',
@@ -269,6 +320,50 @@ window.DADOS = {
         en: 'Anchoring the new dial number (107.3 FM) in 11 seconds using an immediate São Paulo landmark to stop the scroll.'
       },
       ferramentas: ['Google Flow', 'Veo', 'After Effects', 'Premiere']
+    },
+    {
+      id: 'mica-steppes',
+      youtube: 'Sc6OpnhuN0I',
+      duracao: '02:21',
+      formato: 'vertical',
+      titulo: {
+        pt: 'Sci-Fi Worldbuilding — Mica Steppes Hazard Survey',
+        en: 'Sci-Fi Worldbuilding — Mica Steppes Hazard Survey'
+      },
+      cliente: 'Produtora Runa · AI Cinema',
+      ano: '2026',
+      tipo: { pt: 'IA Generativa · Sci-Fi 24fps', en: 'Generative AI · 24fps Sci-Fi' },
+      feito: {
+        pt: 'Curta de ficção científica e worldbuilding em 24fps nativo: direção visual, consistência de bioma alienígena, narrativa estilo guia de campo analógico, síntese neural de voz, sound design imersivo e masterização EBU R128 (-14 LUFS).',
+        en: 'Native 24fps sci-fi worldbuilding short: visual direction, alien-biome continuity, weathered analog field-guide storytelling, neural narration, immersive sound design and EBU R128 (-14 LUFS) mastering.'
+      },
+      problema: {
+        pt: 'Manter coerência estética, física de luz e continuidade cinematográfica em 24fps ao longo de uma expedição sci-fi gerada ponta a ponta por IA.',
+        en: 'Maintaining aesthetic coherence, lighting physics and 24fps cinematic continuity across an end-to-end AI-generated sci-fi expedition.'
+      },
+      ferramentas: ['Google Flow', 'Veo', 'Nano Banana 3', 'ElevenLabs', 'Python / FFmpeg', 'EBU R128 (-14 LUFS)']
+    },
+    {
+      id: 'vela-1979',
+      youtube: '3iGcFKB-pcM',
+      duracao: '02:27',
+      formato: 'vertical',
+      titulo: {
+        pt: 'Dark Historical Thriller — Clarão Duplo: Incidente Vela 1979',
+        en: 'Dark Historical Thriller — Double Flash: 1979 Vela Incident'
+      },
+      cliente: 'Produtora Runa · AI Documentary',
+      ano: '2026',
+      tipo: { pt: 'IA Generativa · Documentário Thriller', en: 'Generative AI · Thriller Documentary' },
+      feito: {
+        pt: 'Curta documental de suspense histórico sobre a Guerra Fria: direção visual cinematográfica de alto contraste, atmosfera de arquivo e satélite, narração neural, trilha e sound design em camadas com masterização broadcast.',
+        en: 'Cold War historical-thriller micro-documentary: high-contrast cinematic visual direction, archival and satellite suspense atmosphere, neural narration, layered sound design and broadcast mastering.'
+      },
+      problema: {
+        pt: 'Construir tensão documental contínua e credibilidade visual de época em formato vertical sem acervo filmado, combinando síntese generativa e edição rítmica.',
+        en: 'Building continuous documentary tension and period visual credibility in vertical format without live-action footage, combining generative synthesis and rhythmic editing.'
+      },
+      ferramentas: ['Google Flow', 'Veo', 'Nano Banana 3', 'ElevenLabs', 'Python / FFmpeg', 'EBU R128 (-14 LUFS)']
     }
   ],
 
@@ -281,7 +376,7 @@ window.DADOS = {
     },
     {
       onde: 'Band — Grupo Bandeirantes de Comunicação',
-      cargo: { pt: 'Produtor e editor de conteúdo digital', en: 'Digital Content Producer & Editor' },
+      cargo: { pt: 'Produtor e editor audiovisual · "Quem Ama Não Esquece" & "Café com a Brisa"', en: 'Audiovisual Producer & Editor · "Quem Ama Não Esquece" & "Café com a Brisa"' },
       periodo: { pt: 'jan/2026 — hoje', en: 'Jan 2026 — present' }
     },
     {
@@ -332,8 +427,10 @@ window.DADOS = {
     { grupo: { pt: 'Automação e engenharia', en: 'Automation & engineering' },
       itens: [
         'Python / FFmpeg',
+        'ExtendScript (Premiere / After Effects)',
         { pt: 'Whisper (alinhamento de legendas)', en: 'Whisper (caption alignment)' },
         { pt: 'Motion programático (HTML/GSAP)', en: 'Programmatic motion (HTML/GSAP)' },
+        'WebRTC / Cloudflare Workers / TypeScript / Rust',
         { pt: 'Automação de canais e publicação', en: 'Channel & publishing automation' },
         'MLOps / Cloud',
         'Git & GitHub (github.com/ShendonC)'
@@ -385,7 +482,10 @@ window.DADOS = {
     // Coloque o PDF em midia/ com este nome, ou mude o caminho aqui.
     curriculo: 'midia/curriculo-luiz-freixo.pdf',
 
-    /* Slate de cauda, embaixo dos botões. Campo vazio não aparece. */
+    /* Slate de cauda, embaixo dos botões. Campo vazio não aparece.
+       'origem' não diz remoto nem presencial de propósito: a preferência
+       é remoto, mas dizer isso aqui filtraria uma boa vaga presencial
+       antes de você poder avaliar. */
     vinculo:  { pt: 'PJ · CLT · Projetos', en: 'Contract · Full-time · Per project' },
     resposta: { pt: 'Menos de 24h',        en: 'Under 24h' },
     origem:   { pt: 'São Paulo, BR',       en: 'São Paulo, BR' }
@@ -412,6 +512,7 @@ window.DADOS = {
     trabalhos:    { pt: 'Trabalhos',             en: 'Selected work' },
     automacao:    { pt: 'Motion e automação ponta a ponta', en: 'End-to-end motion & automation' },
     seloAutomacao:{ pt: '100% automatizado · 60fps',        en: '100% automated · 60fps' },
+    produtosOpenSource: { pt: 'Produtos e código aberto',   en: 'Products & open source' },
     qualificacoes:{ pt: 'Qualificações',         en: 'Qualifications' },
     trajetoria:   { pt: 'Trajetória',            en: 'Experience' },
     experiencia:  { pt: 'Onde trabalhei',        en: 'Where I have worked' },
